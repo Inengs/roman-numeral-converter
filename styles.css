@@ -1,0 +1,53 @@
+body {
+  background-color: darkblue;
+  height: 100vh;
+}
+
+#main-container {
+  display: flex;
+  flex-direction: column;
+    justify-content: center;
+  align-items: center; 
+  text-align: center;   
+}
+
+#ftc {
+  font-size: 1.5rem;
+  color: white;
+}
+
+#RNC {
+  color: white;
+  font-weight: bold;
+
+  font-size: 1.5rem;
+}
+
+#input-box {
+  border-color: white;
+  border-width: 2px;
+  border-style: solid;
+
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+#inputId {
+margin-bottom: 15px;
+  color: white;
+  font-weight: bold;
+}
+
+#number {
+margin-bottom: 15px;
+}
+
+#convert-btn {
+  background-color: orange;
+}
+
+#output{
+  background-color: red;
+  margin: 5px;
+}
